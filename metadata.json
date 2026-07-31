@@ -1,0 +1,6 @@
+{
+  "name": "Sudoku",
+  "description": "A professional offline Sudoku game with multiple themes, a dynamic difficulty system, a tutorial, stats, daily challenges, and interactive hint systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku (經典數獨) - 應用程式使用指南與支援</title>
+    <style>
+        :root {
+            --primary-color: #2b569a;
+            --accent-color: #3b82f6;
+            --text-color: #1e293b;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border-color);
+        }
+        header {
+            text-align: center;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .app-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #2b569a, #3b82f6);
+            color: white;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            font-weight: bold;
+            margin: 0 auto 16px;
+            box-shadow: 0 4px 12px rgba(43, 86, 154, 0.3);
+        }
+        h1 {
+            color: var(--primary-color);
+            margin: 0 0 8px 0;
+            font-size: 2.2rem;
+        }
+        .subtitle {
+            color: #64748b;
+            font-size: 1.1rem;
+            margin: 0;
+        }
+        h2 {
+            color: #0f172a;
+            margin-top: 32px;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        p, li {
+            color: #334155;
+            font-size: 1.05rem;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+        .feature-card {
+            background: #f1f5f9;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .feature-card h3 {
+            margin: 0 0 8px 0;
+            color: var(--primary-color);
+            font-size: 1.1rem;
+        }
+        .feature-card p {
+            margin: 0;
+            font-size: 0.95rem;
+            color: #475569;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .footer {
+            margin-top: 50px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            color: #64748b;
+            font-size: 0.95rem;
+        }
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .badge {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="app-icon">9</div>
+            <h1>Sudoku (經典數獨)</h1>
+            <p class="subtitle">邏輯思考與腦力訓練的最佳遊戲夥伴</p>
+            <div class="badge">Android 應用程式使用指南與服務支援</div>
+        </header>
+
+        <h2>🎮 遊戲玩法與規則簡介</h2>
+        <p>數獨（Sudoku）是一種源自 18 世紀的邏輯填數字遊戲。目標是在 9x9 的網格中填入數字 1 到 9，使每個欄位符合以下規則：</p>
+        <ul>
+            <li><strong>每行（Row）：</strong>包含數字 1 到 9，不可重複。</li>
+            <li><strong>每列（Column）：</strong>包含數字 1 到 9，不可重複。</li>
+            <li><strong>每個 3x3 九宮格：</strong>包含數字 1 到 9，不可重複。</li>
+        </ul>
+
+        <h2>✨ 主要功能亮點</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>🧩 豐富難度等級</h3>
+                <p>提供簡單、中等、困難與專家多種難度題目，適合初學者到高手挑戰。</p>
+            </div>
+            <div class="feature-card">
+                <h3>✏️ 筆記輔助模式</h3>
+                <p>可在格子上標記潛在數字筆記，隨格內數字確定自動更新。</p>
+            </div>
+            <div class="feature-card">
+                <h3>💡 智慧提示與撤銷</h3>
+                <p>遇到難題時提供智慧提示，並支援無限次復原與重做步驟。</p>
+            </div>
+            <div class="feature-card">
+                <h3>📊 戰績與統計數據</h3>
+                <p>完整記錄勝率、最佳通關時間與連勝紀錄，掌握進步軌跡。</p>
+            </div>
+        </div>
+
+        <h2>🛡️ 隱私權與資料保存</h2>
+        <p>本應用程式完全保護使用者隱私，所有遊戲數據（包含遊戲關卡進度與戰績統計）皆安全儲存於您的手機本機記憶體中。本程式使用 Google AdMob 展示非侵入式廣告，維護免費營運。</p>
+        <p>詳細條款請參閱：<a href="privacy-policy.html">Sudoku 應用程式隱私權政策 (Privacy Policy)</a></p>
+
+        <h2>📧 技術支援與問題回饋</h2>
+        <p>若您在遊戲過程中遇到任何問題或有功能建議，歡迎隨時透過電子郵件與我們聯繫：</p>
+        <p><strong>客服信箱：</strong><a href="mailto:bowenchen0717@gmail.com">bowenchen0717@gmail.com</a></p>
+
+        <div class="footer">
+            <p>&copy; 2026 Sudoku App. All rights reserved.</p>
+            <p><a href="privacy-policy.html">隱私權政策 Privacy Policy</a></p>
+        </div>
+    </div>
+</body>
+</html>
